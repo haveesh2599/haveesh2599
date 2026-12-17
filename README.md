@@ -25,13 +25,7 @@ I tested a three-candle reversal rule across 417 simulated trades. It lost money
 ## Tech stack
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./languages-dark.svg"><img width="348" alt="Languages — Python, JavaScript, TypeScript, C" src="./languages-light.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./web-dark.svg"><img width="348" alt="Web and apps — React, Vite, Flask, Streamlit" src="./web-light.svg"></picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./data-dark.svg"><img width="348" alt="AI and data — NumPy, pandas, Jupyter, Gemini" src="./data-light.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./tools-dark.svg"><img width="348" alt="Services and tools — Firebase, Supabase, Git, Vercel" src="./tools-light.svg"></picture>
+  <picture><source media="(max-width: 670px) and (prefers-color-scheme: dark)" srcset="./tech/stack-phone-dark.svg"><source media="(max-width: 670px)" srcset="./tech/stack-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./tech/stack-dark.svg"><img alt="Languages: Python, C, C++, JavaScript, TypeScript, SQL, HTML5, CSS3. Frontend: React.js, Tailwind CSS, Vite, Framer Motion. Backend &amp; Databases: Node.js, Flask, REST APIs, MySQL, MongoDB, Supabase, Firebase Authentication, Cloud Firestore. AI / ML / Data: PyTorch, TensorFlow, scikit-learn, Seaborn, RAG, Streamlit. Cloud, DevOps &amp; Tools: Vercel, Netlify, Render, Git, GitHub, VS Code, Cursor." src="./tech/stack-light.svg"></picture>
 </p>
 
 ## GitHub activity
